@@ -1,0 +1,13 @@
+Cliente (Postman / Front)
+        ↓
+Controller
+        ↓
+DTO (Request)
+        ↓
+Service
+        ↓
+Entidad (Task)
+        ↓
+Repository (JPA)
+        ↓
+Base de datos
